@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504280219198",
+    "project_id": "fastx-f5c89",
+    "storage_bucket": "fastx-f5c89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504280219198:android:e6c3f30cb8df01d83e1b6f",
+        "android_client_info": {
+          "package_name": "com.fastx.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvwuaAm8-kEZKLhCDwIaVhapks0_RVVLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
